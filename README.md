@@ -35,6 +35,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
+<details>
+<summary>Ejemplo de código de Sonic Pi</summary>
+
 [![Sonic Pi](https://img.shields.io/badge/Made%20with-Sonic%20Pi-ff69b4?logo=sonic-pi&logoColor=white)](https://sonic-pi.net/)
 ```ruby
 # Coded by DJ_Dave
@@ -149,10 +152,14 @@ with_fx :panslicer, mix: 0.4 do
   end
 end
 ```
+</details>
 
 ## `Archviz`: hibridando la arquitectura y los motores de videojuegos
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+<details>
+<summary>Ejemplo un modelo hecho en blender representado en STL</summary>
 
 [![Made with Blender](https://img.shields.io/badge/Made%20with-Blender-orange?logo=blender&logoColor=white)](https://www.blender.org/)
 
@@ -4893,7 +4900,7 @@ solid Mesh
 endsolid Mesh
 
 ```
-
+</details>
 
 ### Referencias y Bibliografía
 
