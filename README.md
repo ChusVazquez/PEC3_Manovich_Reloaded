@@ -17,12 +17,7 @@
 
 **Licencia:** Este trabajo se publica bajo Creative Commons [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-Imágenes CC BY [Tubik studio](https://blog.tubikstudio.com/how-to-create-original-flat-illustrations-designers-tips/) 
-
 ---
-
-![Cultura Digital](https://miro.medium.com/max/1400/0*9PyyNvrO2PcD3KuU.png) 
-
 
 
 ## Planteamiento
@@ -156,7 +151,28 @@ end
 
 ## `Archviz`: hibridando la arquitectura y los motores de videojuegos
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### `Blender` + `Godot`, un ejemplo de `Archviz` desde la vertiente _Open Source_
+
+Manovich escribe que el software "ha reemplazado un sinfín de tecnologías físicas, mecánicas y electrónicas" y se ha convertido en "nuestra interfaz con el mundo, los demás, nuestra memoria y nuestra imaginación" (Manovich, 2013). 
+
+Para el Archviz, esto no es una metáfora: el arquitecto que hoy produce una imagen fotorrealista de un edificio que aún no existe trabaja con una cadena de aplicaciones que simulan técnicas de oficios distintos. La clave está en el **meta-medio**: la computadora no es un medio más, sino un recipiente que puede simular y combinar todos los medios anteriores (Manovich, 2013). 
+
+El Archviz se puede dar como hibridación de diferentes disciplinas y el software que llevan asociado a ellas conviviendo en el mismo entorno. En mi caso, debido a mi inclinación por el software libre, voy a plantearlo desde el uso de Blender y Godot:
+
+>[!TIP]
+>- Blender es un software de modelado 3D con licencia GPL.
+>  
+>- Godot es un motor de videojuegos bajo licencia MIT, que no es estrictamente código abierto pero es muy permisivo en sus condiciones de uso y adoptado ampliamente por la comunidad open source. 
+
+Uniendo estos dos, la convivencia antes comentada se vuelve literal: en una sola cadena de trabajo conviven la precisión geométrica del CAD, la lógica de iluminación de la fotografía, el encuadre del cine y la interacción en tiempo real de un motor de videojuegos.
+
+### Porqué es hibridación y no multimedia
+
+Manovich distingue **multimedia** (convivencia contigua de medios: texto al lado de imagen) de **hibridación**, que ocurre cuando "las interfaces, las técnicas y, en última instancia, los supuestos más básicos de diferentes formas y tradiciones mediáticas se unen y dan pie a nuevas gestalts" (Manovich, 2013). 
+
+Un plano con un render técnico pegado al lado es multimedia.
+
+Una previsualización sencilla de un edificio como esta también sería multimedia.
 
 <details>
 <summary>Ejemplo un modelo hecho en blender representado en STL</summary>
@@ -4902,6 +4918,72 @@ endsolid Mesh
 ```
 </details>
 
+Un render de una escena de Blender donde la luz se calcula con trazado de rayos, la textura se genera con pintura digital y el encuadre responde a una decisión cinematográfica ya se acerca más al concepto de hibridación. 
+
+Si todo esto lo añadimos a una experiencia interactiva en Godot, pasamos de ver una previsualización de un proyecto a poderlo visitar, pasear por sus habitaciones, tener noción de la escala real, de la incidencia de la luz... nos permite vivir dentro de nuestro proyecto arquitectónico.
+
+![Previsualización en GIF de un vídeo que muestra un ejemplo de archviz en Godot](recursos/Architectural_visualisation_in_Godot.gif)
+
+Antes del software, cada medio tenía su hardware y sus técnicas estaban atadas a él: la fotografía dependía de la película, el dibujo arquitectónico del papel y lo más parecido a adelantar una previsualización de un proyecto de arquitectura pasaba por realizar una maqueta física. 
+
+El software rompe esa atadura porque lo que se simula no es el medio en sí, sino "sus herramientas e interfaces". Cuando Blender ofrece un motor de path tracing (Cycles), con shaders e iluminación HDR, traduce a algoritmos técnicas de la fotografía de arquitectura. 
+
+Cuando Godot importa ese modelo, genera geometría de colisión y definimos unos controles de movimiento y de cámara para que el entorno sea navegable, traduce a algoritmos la experiencia corporal de recorrer un edificio. 
+
+### El entorno arquitectónico interactivo como "especie" nueva
+
+Manovich advierte que la hibridación no produce una suma mecánica: produce **nuevas especies**. 
+
+El render fotorrealista no es una fotografía de un edificio inexistente, ni un dibujo coloreado, ni un fotograma de cine. La combinación Blender + Godot produce una especie aún más extraña: el **entorno arquitectónico interactivo**, un espacio que responde al usuario. Esto es mucho más que la suma de sus partes.
+
+Volvamos a tomar como ejemplo la "geometría de colisión" como el "eje técnico" que permite esa interacción, algo que no existe en un modelo *CAD* de un edificio, pero es indispensable para definir que no nos caigamos por el suelo o evitar que atravesemos paredes. Esa geometría no pertenece ni a la arquitectura, ni a la fotografía, ni al cine: pertenece a la nueva especie híbrida. 
+
+Un estudio sobre Archviz en fachadas encontró que el 80% de los profesionales usa renders estáticos para interactuar con clientes y que el realismo mejora la percepción de materialidad en un 80% de los casos (Aliaga Contreras, 2023: 80). Godot no elimina esa función, la amplía.
+
+
+La tesis de Manovich es que el software ha reemplazado un sinfín de tecnologías físicas y se ha convertido en el motor universal de la cultura contemporánea (Manovich, 2013). 
+El arquitecto de Archviz que hoy crea una visita virtual ya no dibuja ni fotografía, **edita técnicas**. Selecciona un algoritmo de iluminación en Cycles, otro de materiales, otro de colisión en Godot, y los combina en una escena que no existía antes de esa combinación. Manovich habla de "remezclabilidad": la remezcla se aplica "tanto a los contenidos como a las técnicas, métodos de trabajo y vías de representación y expresión" (Manovich, 2013). El proceso Blender → Godot es remezcla profunda aplicada a la arquitectura. El resultado no es la suma de los medios que entraron en su creación, sino una especie nueva que ya no puede reducirse a ninguno de ellos.
+
+### Diagrama de la hibridación en el Archviz
+
+El siguiente diagrama representa el proceso de hibridación descrito por Manovich aplicado al proceso Blender → Godot. Los medios "padre" (arquitectura, fotografía, cine, programación) no se yuxtaponen: sus técnicas se liberan del hardware, se traducen a software y se fusionan en una nueva especie (el entorno arquitectónico interactivo). 
+
+```mermaid
+flowchart TD
+    subgraph MEDIOS_PADRE["Medios padre (técnicas atadas a hardware)"]
+        A[Arquitectura<br/>geometría, CAD, escala]
+        B[Fotografía<br/>iluminación, materiales PBR, cámara]
+        C[Cine<br/>encuadre, narrativa espacial, movimiento]
+        D[Programación<br/>lógica, interacción, tiempo real]
+    end
+
+    subgraph LIBERACION["Liberación del hardware → traducción a software"]
+        A --> A1[Modelado paramétrico<br/>Blender / Python]
+        B --> B1[Path tracing Cycles<br/>PBR shaders / HDR]
+        C --> C1[Encuadre y cámara<br/>escena 3D / animación]
+        D --> D1[Scripting GDScript<br/>física / colisiones]
+    end
+
+    subgraph FUSION["Fusión en el meta-medio (Blender → Godot)"]
+        A1 --> E[Escena híbrida<br/>modelo + materiales + luz + lógica]
+        B1 --> E
+        C1 --> E
+        D1 --> E
+    end
+
+    E --> F[Nueva especie:<br/>entorno arquitectónico interactivo]
+    F --> G[Render estático<br/>fotorrealista]
+    F --> H[Entorno navegable<br/>en tiempo real]
+    F --> I[Geometría de colisión<br/>eje técnico de la interacción]
+
+    style F fill:#f9f,stroke:#333,stroke-width:2px
+    style E fill:#bbf,stroke:#333
+```
+
+
 ### Referencias y Bibliografía
 
 * Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
+
+#### Referencias por citar y detallar
+https://www.youtube.com/watch?v=w0Z65WTY2yA
