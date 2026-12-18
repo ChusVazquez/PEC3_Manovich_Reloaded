@@ -19,12 +19,13 @@
 
 ---
 
+## Introducción
 
-## Planteamiento
+Mi yo de 10 años quería ser arquitecto y le encantaban los videojuegos (lo de la arquitectura se me ha pasado, lo de los videojuegos no). Si me hubieran dicho que, en el futuro, existiría una disciplina llamada _archviz_ dedicada a fusionar esos dos mundos, aprovechando los motores de videojuegos para crear experiencias interactivas e inmersivas sobre diseños arquitectónicos, tal vez estaría dedicándome a eso.
 
+Pero, si me hubiera dedicado a eso, no hubiera estado buscando actividades atractivas para mis alumnos de programación y acabar descubriendo el _live coding_, que permite programar e interpretar en directo música electrónica, usando el código como instrumento.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
+Justamente son estas dos tecnologías, el `archviz` y el `live coding`, las que voy a analizar en esta PEC3.
 
 ## `Live Coding` con `Sonic Pi`: el código como instrumento visible
 
@@ -5012,9 +5013,11 @@ flowchart TD
     F --> H[Entorno navegable<br/>en tiempo real]
     F --> I[Geometría de colisión<br/>eje técnico de la interacción]
 
-    style F fill:#f9f,stroke:#333,stroke-width:2px
-    style E fill:#bbf,stroke:#333
+    
 ```
+
+### Uso de IA
+- Se ha hecho uso del LLM DeepSeek como soporte en la búsqueda de entrevistas, artículos y trabajos relacionados con los dos temas tratados.
 
 
 ### Referencias y Bibliografía
