@@ -4916,13 +4916,15 @@ solid Mesh
 endsolid Mesh
 
 ```
+Modelo de un faro realizado por mí en Blender (aprovechando la PEC2 de Gráficos 3D) exportado `.stl`, formato que Markdown permite incrustar como un bloque de código y mostrar con un vistor interactivo
 </details>
 
 Un render de una escena de Blender donde la luz se calcula con trazado de rayos, la textura se genera con pintura digital y el encuadre responde a una decisión cinematográfica ya se acerca más al concepto de hibridación. 
 
 Si todo esto lo añadimos a una experiencia interactiva en Godot, pasamos de ver una previsualización de un proyecto a poderlo visitar, pasear por sus habitaciones, tener noción de la escala real, de la incidencia de la luz... nos permite vivir dentro de nuestro proyecto arquitectónico.
 
-![Previsualización en GIF de un vídeo que muestra un ejemplo de archviz en Godot](recursos/Architectural_visualisation_in_Godot.gif)
+![Previsualización en GIF de Architectural visualization in Godot](recursos/Architectural_visualisation_in_Godot.gif)
+[Ver "Architectural visualization in Godot" en YouTube](https://www.youtube.com/watch?v=w0Z65WTY2yA)
 
 Antes del software, cada medio tenía su hardware y sus técnicas estaban atadas a él: la fotografía dependía de la película, el dibujo arquitectónico del papel y lo más parecido a adelantar una previsualización de un proyecto de arquitectura pasaba por realizar una maqueta física. 
 
@@ -4946,7 +4948,7 @@ El arquitecto de Archviz que hoy crea una visita virtual ya no dibuja ni fotogra
 
 ### Diagrama de la hibridación en el Archviz
 
-El siguiente diagrama representa el proceso de hibridación descrito por Manovich aplicado al proceso Blender → Godot. Los medios "padre" (arquitectura, fotografía, cine, programación) no se yuxtaponen: sus técnicas se liberan del hardware, se traducen a software y se fusionan en una nueva especie (el entorno arquitectónico interactivo). 
+En el siguiente diagrama, aprovechando las posibilidades de Markdown para incrustar diagramas escritos en código _Mermaid_, intento ilustrar los conceptos comentados anteriormente sobre proceso de hibridación descrito por Manovich aplicado al proceso Blender → Godot. Los medios "padre" (arquitectura, fotografía, cine, programación) no se suman sin más: sus técnicas se liberan del hardware, se traducen a software y se fusionan en una nueva especie (el entorno arquitectónico interactivo). 
 
 ```mermaid
 flowchart TD
@@ -4983,7 +4985,8 @@ flowchart TD
 
 ### Referencias y Bibliografía
 
-* Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
+- Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
 
-#### Referencias por citar y detallar
-https://www.youtube.com/watch?v=w0Z65WTY2yA
+- Gea, Miguel. (2022). **Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto**. https://github.com/mgea/CCpapers/tree/main/MetodologiaCrowdsourcing
+
+- Aliaga Contreras, F. R. (2023) *Archviz como herramienta proyectual y de interacción para el diseño de fachadas residenciales caso "Urbanización Alto La Merced" - Huancayo*. Tesis de grado. Universidad Peruana Los Andes. https://hdl.handle.net/20.500.12848/5304
