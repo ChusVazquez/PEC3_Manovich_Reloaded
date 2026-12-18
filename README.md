@@ -27,6 +27,8 @@ Pero, si me hubiera dedicado a eso, no hubiera estado buscando actividades atrac
 
 Justamente son estas dos tecnologías, el `archviz` y el `live coding`, las que voy a analizar en esta PEC3.
 
+---
+
 ## `Live Coding` con `Sonic Pi`: el código como instrumento visible
 
 ### Un instrumento que no existe hasta que se ejecuta
@@ -183,6 +185,8 @@ end
 ```
 Se puede copiar, pegar y reproducir en el editor online de Sonic Pi: https://sonic-pi.net/code.html
 </details>
+
+---
 
 ## `Archviz`: hibridando la arquitectura y los motores de videojuegos
 
@@ -5015,12 +5019,12 @@ flowchart TD
 
     
 ```
-
-### Uso de IA
+---
+## Uso de IA
 - Se ha hecho uso del LLM DeepSeek como soporte en la búsqueda de entrevistas, artículos y trabajos relacionados con los dos temas tratados.
+---
 
-
-### Referencias y Bibliografía
+## Referencias y Bibliografía
 
 - Manovich, Lev. (2013). **El Software toma el mando**. Barcelona: Editorial UOC. 
 
