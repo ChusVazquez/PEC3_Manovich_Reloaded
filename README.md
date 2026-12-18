@@ -160,9 +160,9 @@ Para el Archviz, esto no es una metáfora: el arquitecto que hoy produce una ima
 El Archviz se puede dar como hibridación de diferentes disciplinas y el software que llevan asociado a ellas conviviendo en el mismo entorno. En mi caso, debido a mi inclinación por el software libre, voy a plantearlo desde el uso de Blender y Godot:
 
 >[!TIP]
->- Blender es un software de modelado 3D con licencia GPL.
+>- Blender es un software de modelado 3D con licencia GPL: https://www.blender.org/
 >  
->- Godot es un motor de videojuegos bajo licencia MIT, que no es estrictamente código abierto pero es muy permisivo en sus condiciones de uso y adoptado ampliamente por la comunidad open source. 
+>- Godot es un motor de videojuegos bajo licencia MIT, que no es estrictamente código abierto pero es muy permisivo en sus condiciones de uso y adoptado ampliamente por la comunidad open source: https://godotengine.org/es/
 
 Uniendo estos dos, la convivencia antes comentada se vuelve literal: en una sola cadena de trabajo conviven la precisión geométrica del CAD, la lógica de iluminación de la fotografía, el encuadre del cine y la interacción en tiempo real de un motor de videojuegos.
 
