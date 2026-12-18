@@ -28,10 +28,43 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 ## `Live Coding` con `Sonic Pi`: el código como instrumento visible
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+### Un instrumento que no existe hasta que se ejecuta
+Hay una escena que se repite en las performances de live coding: alguien frente a un portátil, una pantalla proyectada con líneas de código, y un sonido que va cambiando a medida que esas líneas se escriben. No hay partitura, no hay instrumento físico, no hay pista pregrabada. 
+Hay código escribiéndose y ejecutándose en tiempo real. 
+
+*Sonic Pi*, el entorno creado por **Sam Aaron** en colaboración con la Raspberry Pi Foundation, fue diseñado exactamente para eso: un lenguaje basado en Ruby con síntesis de audio SuperCollider que permite "convertir tu computadora en un estudio de música live coding completamente en red" (Aaron, S. 2025).
+
+>[!TIP]
+>- *SuperCollider*: Motor de síntesis de audio que también tiene su propio lenguaje de programación (`sclang`)
+>
+>- *Sonic Pi*: Entorno con un lenguaje basado en `Ruby`. Usa el motor *SuperCollider* pero nos proporciona un acceso más intuitivo y accesible. Se creó con el objetivo de hacer atractiva la programación a alumnos de primaria y secundaria.
+
+
+La pregunta que plantea esa escena es dónde está (o qué es) el instrumento. No hay un piano detrás del código ni una consola de mezclas debajo de la pantalla. El PC no media entre el músico y el sonido, es el lugar donde el sonido ocurre. 
+
+
+### Porqué es hibridación (y no remediación)
+La remediación describe cómo los medios nuevos "remedian" a los viejos: simulan su apariencia, su interfaz, su lógica de superficie.  La hibridación, en cambio, ocurre cuando las técnicas de medios distintos se liberan del hardware, se traducen a algoritmos y se combinan en un mismo entorno de software, dando lugar a especies mediáticas que no pueden reducirse a la suma de sus partes.
+
+En el live coding con Sonic Pi, la remediación está presente pero es solo la puerta de entrada. El código `play 60` o `sample :bd_haus` *remedia* la ejecución instrumental: simula el efecto de tocar una nota o de golpear un bombo. La pantalla que muestra el código *remedia* la partitura: simula la notación musical en forma ejecutable. Pero quedarse ahí sería describir solo la superficie. 
+
+Lo que ocurre en Sonic Pi es hibridación: la técnica de la composición musical (secuenciar, armonizar, estructurar el tiempo), la técnica de la programación (loops, condicionales, variables, funciones) y la de la interpretación en vivo se fusionan en un mismo objeto ejecutable. El `live_loop` no es un instrumento remediado ni una partitura remediada: es un bloque de código que *es* ambas cosas a la vez y ninguna por separado. 
+
+DJ_Dave describe esa fusión desde la experiencia: "La forma en que interactúo con el live coding, la forma en que es sensible al tiempo y tienes que estar conectado a ello, realmente se siente como interactuar con un instrumento" (DJ_Dave, 2026). Pero ese "instrumento" no remedia al piano ni a la guitarra: es una especie nueva que solo existe porque el software permitió que técnicas de composición y técnicas de programación mutaran en el mismo caldo de cultivo. La pantalla no muestra "la representación" de la música (como podría ocurrir en un editor como, por ejemplo Logic Pro), muestra la música misma en su forma ejecutable. 
+
+>[!TIP]
+>DJ_Dave es una artista elctropop experimental conocida por sus sesiones de live coding, también llamadas "algoraves", en las que usa `Sonic Pi` y `Strudel` (otro entorno-lenguaje para live coding).
+>
+>https://earth-agency.com/artist/dj_dave/
+>
+>https://www.youtube.com/@dj_dave____
+
+### Liberando los instrumentos musicales del hardware
+Antes del software, cada medio tenía su hardware y sus técnicas estaban atadas a él: la música dependía de instrumentos físicos y partituras. El software rompe esa atadura porque lo que se simula no es el medio en sí, sino "sus herramientas e interfaces". Cuando Sonic Pi ofrece comandos como `sample`, `sleep`, `live_loop` o `play`, está traduciendo a algoritmos técnicas que antes pertenecían a la ejecución instrumental, a la secuenciación de ritmos y a la composición musical. El código real de DJ_Dave en Sonic Pi lo muestra: combina un `live_loop` con una función escrita por ella para permitir la ejecución de patrones, añade efectos con `with_fx` y, mediante `sleep` y `sync:` ajusta los nuevos loops que vemos programar en vivo para incluirlos sin que entren descompasados. La técnica de la interpretación en vivo, liberada del instrumento físico, se ha vuelto algoritmo.
+
 
 <details>
-<summary>Ejemplo de código de Sonic Pi</summary>
+<summary>Ejemplo de código de Sonic Pi creado por DJ_Dave</summary>
 
 [![Sonic Pi](https://img.shields.io/badge/Made%20with-Sonic%20Pi-ff69b4?logo=sonic-pi&logoColor=white)](https://sonic-pi.net/)
 ```ruby
@@ -147,6 +180,7 @@ with_fx :panslicer, mix: 0.4 do
   end
 end
 ```
+Se puede copiar, pegar y reproducir en el editor online de Sonic Pi: https://sonic-pi.net/code.html
 </details>
 
 ## `Archviz`: hibridando la arquitectura y los motores de videojuegos
@@ -4990,3 +5024,7 @@ flowchart TD
 - Gea, Miguel. (2022). **Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto**. https://github.com/mgea/CCpapers/tree/main/MetodologiaCrowdsourcing
 
 - Aliaga Contreras, F. R. (2023) *Archviz como herramienta proyectual y de interacción para el diseño de fachadas residenciales caso "Urbanización Alto La Merced" - Huancayo*. Tesis de grado. Universidad Peruana Los Andes. https://hdl.handle.net/20.500.12848/5304
+
+- SoundCloud Stories (2026). Sound Advice: DJ_Dave. https://soundcloud.com/stories/post/dj-dave-interview-sound-advice
+
+- NPR (2026). DJ_Dave's Hardcore Software is code you can dance to. https://www.npr.org/2026/10/05/nx-s1-5904548/dj-daves-hardcore-software-is-code-you-can-dance-to
